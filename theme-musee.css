@@ -1,0 +1,52 @@
+/* フレンチミュゼ風：美術館の壁（ボルドー）と金の額縁、作品の説明カードのような文字 */
+@import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;1,400&family=Cormorant+Garamond:ital,wght@0,400;1,400&display=swap");
+:root{--rose:#7d2f3c;--rose2:#efe6d6;--mauve:#5e2430;--beige:#f3ecdf;--ink:#3b2a26;--mut:#9a8873;--line:#e2d6c2;
+--gold:#b8985a;--wall:#6e2a35;--en:"Bodoni Moda","Didot",serif}
+body{background:#faf6ee}
+.bar{background:var(--wall);color:#e9d9b8}
+.hd{background:#faf6eefa;border-bottom:1px solid var(--gold)}
+.logo .sc{color:var(--wall)}
+.logo small{color:var(--gold)}
+.fav-ic{color:var(--wall)}
+.fav-ic b{background:var(--wall)}
+
+/* 壁と額縁 */
+.hero{background:radial-gradient(ellipse at 50% 30%,#84364300,#0003 90%),var(--wall);height:590px}
+.hero::before{inset:14px;background:none;border:1px solid #b8985a88;outline:1px solid #b8985a44;outline-offset:-6px}
+.hero h1{color:#f1e3c4;font-style:italic;font-size:40px;left:30px;top:40px}
+.hero h1::after{content:"— Musée de mes vêtements —";display:block;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:12px;letter-spacing:.2em;color:var(--gold);margin-top:10px}
+.hero .card{left:30px;top:186px;background:#faf6ee;border:1px solid var(--gold);padding:14px 18px;box-shadow:0 6px 16px #0004}
+.hero .card::before{content:"N° 01";display:block;font-family:var(--en);font-size:10px;color:var(--gold);letter-spacing:.2em;margin-bottom:4px}
+.hero .card p{color:var(--ink);font-size:16px}
+.hero .card .sc{color:var(--wall);font-size:20px}
+.hero .p1,.hero .p2{border:9px solid;border-image:linear-gradient(135deg,#e7cf94,#a98444 30%,#f3e2b0 55%,#8e6a33 80%,#d9bd7f) 1;
+  padding:6px;background:#f6efe0;box-shadow:0 14px 28px #0006,inset 0 0 0 1px #8e6a33}
+.hero .p1{top:150px;right:30px;width:50%;height:278px}
+.hero .p2{left:34px;bottom:40px;width:38%;height:186px}
+.hero .copy{color:#f1e3c4;right:30px;bottom:34px;font-family:"Cormorant Garamond",var(--jp);font-size:11px}
+
+.rank{background:var(--rose2);border-top:1px solid var(--gold);border-bottom:1px solid var(--gold)}
+.rank .ph{border:4px solid #fff;outline:1px solid var(--gold);aspect-ratio:3/4}
+.ttl .en{font-style:italic;letter-spacing:.08em;color:var(--wall)}
+.ttl small{color:var(--gold)}
+.ttl::after{content:"";display:block;width:40px;height:1px;background:var(--gold);margin:10px auto 0}
+.more{border-color:var(--gold);color:var(--wall);font-style:italic}
+
+/* 作品と説明カード */
+.look .ph,.it .ph{border:6px solid #fff;outline:1px solid var(--line);box-shadow:0 4px 12px #3b2a2614}
+.look .ph span{font-family:var(--en);font-style:italic}
+.it .br{font-style:italic;color:var(--gold)}
+.it .j{color:var(--wall)}
+.chip{border-color:var(--line);background:#faf6ee}
+.chip.on{background:var(--wall);border-color:var(--wall)}
+.search{border-bottom-color:var(--gold);background:none}
+.btn{background:var(--ink)}
+.btn.rose{background:var(--wall)}
+.btn.w{border-color:var(--gold)}
+.phead .ph{border:10px solid;border-image:linear-gradient(135deg,#e7cf94,#a98444 30%,#f3e2b0 55%,#8e6a33 80%,#d9bd7f) 1;padding:6px;background:#f6efe0}
+.rv{background:#fff;border:1px solid var(--gold)}
+.rv dt{color:var(--wall)}
+.drawer{background:#faf6ee}
+.ft{background:var(--wall);color:#e9d9b8}
+.ft .sc{color:#f1e3c4}
+.ft small{color:#c9b28a}

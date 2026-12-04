@@ -1,0 +1,39 @@
+/* A. パリのカフェ：赤白ストライプの日よけ、黒板メニュー、ミルクティー色 */
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,400&family=Great+Vibes&display=swap");
+:root{--rose:#b5434a;--rose2:#f3e6d6;--mauve:#efe3d2;--beige:#f2e7d7;--ink:#3d2c24;--mut:#a08a77;--line:#e6d8c6;
+--en:"Playfair Display",serif;--sc:"Great Vibes",cursive;--red:#b5434a;--board:#2f3a33}
+body{background:#fbf6ee}
+.bar{background:var(--red);color:#fff4e6}
+.hd{background:#fbf6eefa;border-bottom:0;box-shadow:0 1px 0 var(--line)}
+.logo .sc{color:var(--red);font-size:36px}
+.fav-ic,.logo small{color:var(--red)}
+.fav-ic b{background:var(--red)}
+/* 日よけ */
+.hero{height:630px;background:#f4ead9}
+.hero::before{inset:0 0 auto 0;height:58px;background:repeating-linear-gradient(90deg,var(--red) 0 26px,#fff7ec 26px 52px);
+  -webkit-mask:radial-gradient(26px 14px at 26px 58px,#0000 98%,#000) 0 0/52px 100%;mask:radial-gradient(26px 14px at 26px 58px,#0000 98%,#000) 0 0/52px 100%;filter:drop-shadow(0 4px 3px #0002)}
+.hero h1{top:76px;left:0;right:0;text-align:center;font-style:italic;font-size:32px;line-height:1.1;color:var(--ink);letter-spacing:.04em}
+.hero h1::after{content:"Café · Mode · Paris";display:block;font-family:var(--en);font-style:normal;font-size:10px;letter-spacing:.4em;color:var(--red);margin-top:8px}
+.hero .p1{top:196px;right:24px;width:52%;height:300px;border:8px solid #fff;box-shadow:0 10px 24px #3d2c2433;transform:rotate(2deg)}
+.hero .p2{left:22px;bottom:auto;top:336px;width:40%;height:190px;border:7px solid #fff;box-shadow:0 10px 24px #3d2c2433;transform:rotate(-3deg)}
+/* 黒板メニュー */
+.hero .card{left:22px;top:206px;background:var(--board);border:6px solid #8a6a4a;padding:12px 16px;box-shadow:0 6px 14px #0003}
+.hero .card p{color:#f4efe4;font-size:15px;font-style:italic}
+.hero .card .sc{color:#f2c9c0;font-size:24px}
+.hero .copy{right:24px;bottom:22px;color:var(--ink)}
+.rank{background:repeating-linear-gradient(90deg,#f3e6d6 0 26px,#f8efe3 26px 52px)}
+.rank .ph{border-radius:50%;border:4px solid #fff}
+.ttl .en{font-style:italic;letter-spacing:.06em;color:var(--ink)}
+.ttl small{color:var(--red)}
+.more{border-radius:99px;border-color:var(--red);color:var(--red);font-style:italic}
+.look .ph,.it .ph{border:6px solid #fff;box-shadow:0 4px 12px #3d2c241a}
+.it .br{color:var(--red);font-style:italic}
+.chip{border-radius:99px;background:#fff}
+.chip.on{background:var(--red);border-color:var(--red)}
+.btn{border-radius:99px}
+.btn.rose{background:var(--red)}
+.rv{background:var(--board);color:#f4efe4}
+.rv dt{color:#f2c9c0}
+.ft{background:var(--board);color:#e9e2d3}
+.ft .sc{color:#f2c9c0}
+.ft::before{content:"";display:block;height:30px;margin:-50px -20px 30px;background:repeating-linear-gradient(90deg,var(--red) 0 26px,#fff7ec 26px 52px)}

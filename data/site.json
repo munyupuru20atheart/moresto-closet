@@ -1,0 +1,305 @@
+{
+  "hero": [
+    "images/top1.jpg",
+    "images/post-pink-01.jpg"
+  ],
+  "items": [
+    {
+      "id": "HL-001",
+      "brand": "SHEIN",
+      "name": "ピンクカーディガン",
+      "category": "アウター",
+      "size": "S",
+      "judge": "盛れスト",
+      "status": "販売中",
+      "good": "薄いのに羽織るだけで寒さ軽減！持ち運びにもGOODദ്ദി^._.^)⭐️／コーラルピンクっぽくて誰にでも似合いそうな色味🩷／袖や丈のフリフリでかわいさプラス／二の腕カバーできちゃう",
+      "bad": "薄くて軽いから、出先で脱ぐとお店に忘れがちｗ（実際やった）",
+      "tip": "キャミやTシャツ、いろんなものの上にサッと羽織れる／カラーコーデに最適",
+      "link": "https://onelink.shein.com/61/68uft4h69lqn?ismg_ol=LOFjsdgkJWs_01_KOC-C",
+      "photo": "images/HL-001.jpg",
+      "posts": [
+        "pink-01",
+        "vlog-06"
+      ],
+      "linkType": "アフィリエイト",
+      "public": "はい"
+    },
+    {
+      "id": "HL-002",
+      "brand": "SHEIN",
+      "name": "ピンクドットキャミソール",
+      "category": "トップス",
+      "size": "S",
+      "judge": "盛れスト",
+      "status": "販売中",
+      "good": "イチゴミルク色のピンクにドットって最強🥰／胸元と裾のレースが上品",
+      "bad": "胸元が結構開く＆胸の位置が少し低めに感じる（中にレースキャミを仕込むと着れる）",
+      "tip": "単体より重ね着が今どきで一気に盛れる／ピンクカーデと合わせるとセット感でてよき",
+      "link": "https://onelink.shein.com/61/68uk4q1xgtuv?ismg_ol=Ij4628cBZRU_01_KOC-C",
+      "photo": "images/HL-002.jpg",
+      "posts": [
+        "pink-01",
+        "vlog-06"
+      ],
+      "linkType": "アフィリエイト",
+      "public": "はい"
+    },
+    {
+      "id": "HL-003",
+      "brand": "SHEIN",
+      "name": "厚底めホワイトスニーカー",
+      "category": "シューズ",
+      "size": "24",
+      "judge": "盛れスト",
+      "status": "販売中",
+      "good": "なんにでも合う万能スニーカー（リピしてます笑）／ソールの粒柄がかわいい／柔らかくてフィットして細見え／軽めで歩きやすい",
+      "bad": "長時間歩くと足先が疲れる（いつもの0.5上のサイズだとラクかも？）",
+      "tip": "デニムでもミニスカでも、かわいい系でもかっこいい系でもなんでもOK",
+      "link": "https://onelink.shein.com/61/68um04xy10rj?ismg_ol=6kBNoBEvPmC_01_KOC-C",
+      "photo": "images/HL-003.jpg",
+      "posts": [
+        "pink-01",
+        "vlog-06"
+      ],
+      "linkType": "アフィリエイト",
+      "photos": [
+        "images/HL-003.jpg",
+        "images/HL-003_2.jpg"
+      ],
+      "public": "はい"
+    },
+    {
+      "id": "HL-004",
+      "brand": "amood",
+      "name": "水色のキャミ・カーデセット",
+      "category": "トップス",
+      "size": "FREE",
+      "judge": "盛れスト",
+      "status": "販売中",
+      "good": "くすみ無しの「空色」がドンピシャに可愛い🩵／キャミとカーデがセットだから合わせに困らない◎／胸元と裾のフリフリで可愛さちゃんとある／細かいお花柄もすっきり見えていい💐",
+      "bad": "",
+      "tip": "水色はそのまま甘く、シルエットだけ大人寄せ／ちょい肌見せでお姉さん寄せ",
+      "link": "https://link.amood.jp/lwyt9jk",
+      "photo": "images/HL-004.jpg",
+      "posts": [
+        "pink-01"
+      ],
+      "linkType": "ふつう",
+      "public": "はい"
+    },
+    {
+      "id": "HL-005",
+      "brand": "ZOZOTOWN",
+      "name": "キラキラのリボン付きパンプス",
+      "category": "シューズ",
+      "size": "24",
+      "judge": "盛れスト",
+      "status": "販売中",
+      "good": "何回履いたかわからんくらいお気に入りᐡᴗ͈  ̫ ᴗ͈ᐡ🍒／シルバーなのに何にでも合うｗ／コーデのアクセントになって良き😘",
+      "bad": "",
+      "tip": "シルバーは派手そう…って子も、／コーデのアクセントになるよ◎／背中押す！！",
+      "link": "https://zozo.jp/?c=gr&did=131587429",
+      "photo": "images/HL-005.jpg",
+      "posts": [
+        "pink-01",
+        "sweet-02"
+      ],
+      "linkType": "ふつう",
+      "public": "はい"
+    },
+    {
+      "id": "HL-006",
+      "brand": "SHEIN",
+      "name": "黒のフリル・リボン・パール付きトップス",
+      "category": "トップス",
+      "size": "S",
+      "judge": "盛れスト",
+      "status": "売り切れ",
+      "good": "フリル・リボン・パール、／特製かわいい全部乗せ🍜（笑）／デコルテ開いてるけど胸元は気にしなくて大丈夫／形がかわいすぎる＆生地感も安っぽくない◎／メロりん服だからガーリー好きな子には刺さると思う💘",
+      "bad": "ちょいガンダム化／（髪の毛おろせば誤魔化せるｗ）／Sサイズだと脇まわりちょい小さめ。／腕上げたときちょいキツ…！",
+      "tip": "髪の毛おろして肩の部分を隠す／（風が吹いたときは何とかするｗ）／ボトム次第でかわいくもおとなっぽくもできる☆彡",
+      "link": "",
+      "photo": "images/HL-006.jpg",
+      "posts": [
+        "sweet-02"
+      ],
+      "linkType": "アフィリエイト",
+      "public": "はい"
+    },
+    {
+      "id": "HL-007",
+      "brand": "SHEIN",
+      "name": "ブラックのブーツカットデニム",
+      "category": "ボトムス",
+      "size": "M",
+      "judge": "盛れスト",
+      "status": "販売中",
+      "good": "黒デニムずっと探してて、やっと出会えた！／縦ラインが細見え／合わせやすいブラック／丈感もぴったりで最高😘",
+      "bad": "チャックが少し硬い👉🏻( ֊  ̫ ֊   )👈🏻🌀",
+      "tip": "困ったときはこれ！なんにでも合う／甘めトップスの日はパンツをこれでシンプルに",
+      "link": "https://onelink.shein.com/62/6a3a54d9cnpk?ismg_ol=6ixPyDJxG11_01_KOC-C",
+      "photo": "images/HL-007.jpg",
+      "posts": [
+        "sweet-02"
+      ],
+      "linkType": "アフィリエイト",
+      "photos": [
+        "images/HL-007.jpg",
+        "images/HL-007_2.jpg"
+      ],
+      "public": "はい"
+    },
+    {
+      "id": "HL-008",
+      "brand": "SHEIN",
+      "name": "白の小花柄ロングワンピース",
+      "category": "ワンピース",
+      "size": "M",
+      "judge": "惜しスト",
+      "status": "販売中",
+      "good": "淡くて儚くて超スキ໒꒰݂𓂂ིྀᴗ . ᴗ𓂂݂ᐢ꒱ིྀ𐰉🩵💫／ふわっと感がｋａｗａｉｉ",
+      "bad": "ちょい肩ガンダム化するかも",
+      "tip": "カーデ羽織ると大丈夫◎",
+      "link": "https://onelink.shein.com/62/6a46p4q5q9ng?ismg_ol=Fr3KB2Vtcmn_01_KOC-C",
+      "photo": "images/HL-008.jpg",
+      "posts": [
+        "review-03"
+      ],
+      "linkType": "アフィリエイト",
+      "public": "はい"
+    },
+    {
+      "id": "HL-009",
+      "brand": "your closet（nugu）",
+      "name": "シアーオープンクロップドカーディガン",
+      "category": "アウター",
+      "size": "Free",
+      "judge": "盛れスト",
+      "status": "売り切れ",
+      "good": "薄手でなんでも合う〜❤︎／エアコン効いたところにも心配なく行ける！／薄手だから持ち運びもしやすいദ്ദി˙◡･) 🪄",
+      "bad": "",
+      "tip": "",
+      "link": "",
+      "photo": "images/HL-009.jpg",
+      "posts": [
+        "review-03"
+      ],
+      "linkType": "ふつう",
+      "photos": [
+        "images/HL-009.jpg",
+        "images/HL-009_2.jpg"
+      ],
+      "public": "はい"
+    },
+    {
+      "brand": "SHEIN",
+      "judge": "盛れスト",
+      "good": "キラキラリボンメロすぎᐡ⸝⸝>  ̫ <⸝⸝ᐡ✌🏻💘／ぜんたいにきらきらついてるから、コーデのアクセントになるっ！✨／太めデザインだけど太見えしない🙆🏻‍♀️／太ももにもゆとりがあって、長時間履いてても着疲れしない",
+      "bad": "リボンデカくて座る時ちょい邪魔だけど、可愛さが全てをカバーしているw／洗濯するとキラキラが取れやすい",
+      "tip": "甘めトップスでメロりんに／最初にリボンのつけ方わかっちゃえば、リボン難しい問題は突破できるョ！ｗ",
+      "link": "https://onelink.shein.com/63/6a68p0ccjorl?ismg_ol=CzmUk84HDGf_01_KOC-C",
+      "linkType": "アフィリエイト",
+      "posts": [
+        "vlog-06"
+      ],
+      "id": "HL-010",
+      "name": "うしろリボンのキラキラジーンズ",
+      "category": "ボトムス",
+      "size": "M",
+      "status": "販売中",
+      "photo": "images/HL-010.jpg",
+      "photos": [
+        "images/HL-010.jpg",
+        "images/HL-010_2.jpg"
+      ],
+      "public": "はい"
+    },
+    {
+      "brand": "SHEIN",
+      "judge": "盛れスト",
+      "good": "ウェスティ付きでイチコロ🤍／見た目以上に大容量！13インチのMacBook Airもちょうど入る／チャック付きで安心感あり。持ち手もちょうどいい長さで持ちやすい",
+      "bad": "白だから汚れが目立ちやすい",
+      "tip": "いろんな服に合います(,,･`ﾉ｡･´)ｺｼｮﾘw",
+      "link": "https://onelink.shein.com/63/6a6902wkk30y?ismg_ol=8SsRVXPYPzy_01_KOC-C",
+      "linkType": "アフィリエイト",
+      "posts": [
+        "vlog-06"
+      ],
+      "id": "HL-011",
+      "name": "わんこキーホルダー付きキルティングトート",
+      "category": "バッグ",
+      "size": "ワンサイズ",
+      "status": "売り切れ",
+      "photo": "images/HL-011.jpg",
+      "photos": [
+        "images/HL-011.jpg"
+      ],
+      "public": "はい"
+    }
+  ],
+  "posts": [
+    {
+      "id": "vlog-06",
+      "title": "Vlog｜好きな服を着て出かける28歳の1日",
+      "date": "2026-11-17",
+      "desc": "",
+      "reel": "https://www.instagram.com/reel/Df10NQwSZvl/",
+      "photo": "images/post-vlog-06.jpg",
+      "items": [
+        "HL-001",
+        "HL-002",
+        "HL-010",
+        "HL-003",
+        "HL-011"
+      ],
+      "public": "はい"
+    },
+    {
+      "id": "review-03",
+      "title": "かわいいけど“惜しスト”な服を正直レビュー",
+      "date": "2026-11-11",
+      "desc": "",
+      "reel": "https://www.instagram.com/reel/DfmePzJyeWH/",
+      "photo": "images/post-review-03.jpg",
+      "items": [
+        "HL-008",
+        "HL-009"
+      ],
+      "public": "はい"
+    },
+    {
+      "id": "sweet-02",
+      "title": "骨ストでも甘い服を着たい日のコーデ",
+      "date": "2026-11-05",
+      "desc": "",
+      "reel": "https://www.instagram.com/reel/DfW57OiSqE1/",
+      "photo": "images/post-sweet-02.jpg",
+      "items": [
+        "HL-006",
+        "HL-007",
+        "HL-005"
+      ],
+      "public": "はい"
+    },
+    {
+      "id": "pink-01",
+      "title": "28歳、ピンクって痛い？",
+      "date": "2026-11-01",
+      "desc": "甘めが好き！骨ストの正直レビュー",
+      "reel": "https://www.instagram.com/p/DfMjuYgyn44/",
+      "photo": "images/post-pink-01.jpg",
+      "items": [
+        "HL-001",
+        "HL-002",
+        "HL-003",
+        "HL-004",
+        "HL-005"
+      ],
+      "public": "はい"
+    }
+  ],
+  "tiles": {
+    "盛れスト": "images/HL-006.jpg",
+    "Favorite": "images/HL-005.jpg"
+  }
+}

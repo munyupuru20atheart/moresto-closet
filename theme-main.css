@@ -1,0 +1,76 @@
+/* 標準のデザイン（2026-11-26 本人が決定・同日シルバーで調整）
+   背景：ページ全体が白い大理石（灰色の石目）／色：シルバー＋くすんだ水色を少しだけ／配置：最初の試作のまま */
+/* フォント：A 上品なファッション誌（2026-11-28 本人が決定）Bodoni Moda（斜体）＋ Parisienne ＋ Zen Old Mincho */
+@import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;1,400&family=Parisienne&family=Zen+Old+Mincho:wght@400;600&display=swap");
+:root{--rose:#7f9fb4;--rose2:#eef2f5;--mauve:#e9edf0;--beige:#f4f6f8;--ink:#30343a;--mut:#9097a0;--line:#dfe3e7;
+--silver:#b9bfc6;--silver-g:linear-gradient(135deg,#eef0f2,#b7bdc4 35%,#f7f8f9 55%,#a9b0b8 80%,#e3e6e9);
+--blue:#a8c3d4;--blue-d:#7f9fb4;--en:"Bodoni Moda",serif;--sc:"Parisienne",cursive;--jp:"Zen Old Mincho",serif}
+body{background:#fbfbfb url(images/marble_silver_tile.jpg) center top/1520px repeat}
+main{background:none}
+.bar{background:#ffffffd9;color:var(--mut);letter-spacing:.16em;border-bottom:1px solid var(--line)}
+.hd{background:#ffffffe6;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.logo .sc{color:var(--ink);font-size:34px}
+.logo small{color:var(--mut)}
+.fav-ic{color:var(--ink)}
+.fav-ic b{background:var(--blue-d)}
+.drawer{background:#fbfbfb url(images/marble_silver.jpg) center/600px}
+
+/* トップ */
+.hero{background:none}
+.hero::before{background:none}
+.hero h1{font-family:"Bodoni Moda",serif;color:var(--ink);font-size:36px;letter-spacing:.06em;font-style:italic}
+.hero .card{background:#ffffffeb;border:1px solid var(--line);border-left:0;box-shadow:0 8px 24px #30343a12}
+.hero .card p{font-family:"Bodoni Moda",serif;color:var(--ink);font-size:17px}
+.hero .card .sc{color:var(--blue-d)}
+.hero .copy{color:var(--ink)}
+
+/* 写真：白い台紙＋シルバーの細い額 */
+.hero .p1,.hero .p2,.phead .ph{padding:7px;background:#fff;border:1.5px solid;border-image:var(--silver-g) 1;box-shadow:0 16px 30px #30343a1f}
+.rank .ph,.look .ph,.it .ph{border:1px solid var(--silver)}
+.it .ph{background:#f4f6f8}
+
+.rank{background:#ffffffa6;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.rank a{font-family:"Bodoni Moda",serif;color:var(--ink)}
+.ttl .en{font-family:"Bodoni Moda",serif;font-size:24px;letter-spacing:.24em}
+.ttl small{color:var(--mut)}
+.ttl::after{content:"";display:block;width:56px;height:1px;background:var(--silver-g);margin:12px auto 0}
+.more{font-family:"Bodoni Moda",serif;font-size:12px;border:1px solid var(--silver);color:var(--ink);background:#ffffffb3}
+.look .ph span{font-family:"Bodoni Moda",serif;color:var(--ink)}
+.it .br{font-family:"Bodoni Moda",serif;color:var(--mut)}
+.it .j{color:var(--blue-d)}
+.chip{background:#ffffffd0}
+.chip.on{background:var(--ink);border-color:var(--ink)}
+.search{border-bottom-color:var(--silver)}
+.btn{background:var(--ink)}
+.btn.rose{background:var(--blue-d)}
+.btn.w{background:#ffffffd0;border-color:var(--silver)}
+.spec{background:#ffffffa6}
+.rv{background:#ffffffd9;border:1px solid var(--line)}
+.rv dt{color:var(--blue-d)}
+.ft{background:#ffffffc7;border-top:1px solid var(--line);color:var(--ink)}
+.ft .sc{color:var(--ink)}
+.ft a{font-family:"Bodoni Moda",serif}
+.drawer a{font-family:"Bodoni Moda",serif}
+
+/* 服の写真は正方形（2026-11-28：上半身・足元などの切り抜きに合わせる） */
+.it .ph,.detail .phead .ph{aspect-ratio:1/1}
+.thumbs{display:flex;gap:8px;margin-top:10px}
+.thumbs button{width:64px;height:64px;padding:0;border:1px solid var(--silver);background:#fff;opacity:.55;cursor:pointer;overflow:hidden}
+.thumbs button.on{opacity:1;border-color:var(--ink)}
+.thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* トップの2枚の写真：画面の幅が変わっても縦横の比率は同じ（2026-11-28） */
+.hero{height:auto;aspect-ratio:390/560}
+.hero .p1{height:auto;aspect-ratio:7/10}
+.hero .p2{height:auto;aspect-ratio:4/5}
+/* パソコン：写真を横に並べて、両側の余白を使う */
+@media (min-width:900px){
+  .hero{aspect-ratio:auto;height:660px}
+  .hero h1{left:60px;top:70px;font-size:60px}
+  .hero .card{top:300px;padding:22px 40px 22px 60px}
+  .hero .card p{font-size:20px}
+  .hero .card .sc{font-size:28px}
+  .hero .p1{right:6%;top:56px;width:30%}
+  .hero .p2{left:39%;right:auto;top:190px;bottom:auto;width:22%}
+  .hero .copy{left:60px;right:auto;bottom:70px;width:auto;text-align:left;font-size:13px}
+}

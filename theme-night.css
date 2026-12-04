@@ -1,0 +1,50 @@
+/* D. 夜カフェ（ジャズ・マヌーシュ）：ネイビーにゴールド、キャンドルの灯り、アールデコの線 */
+@import url("https://fonts.googleapis.com/css2?family=Poiret+One&family=Italiana&display=swap");
+:root{--rose:#e2b97a;--rose2:#1c2440;--mauve:#141a30;--beige:#1a2140;--ink:#f1e8d8;--mut:#a7a3b5;--line:#2c3558;
+--en:"Poiret One","Italiana",serif;--gold:#d9b273;--navy:#151b33}
+body{background:var(--navy);color:var(--ink)}
+.bar{background:#0e1326;color:var(--gold)}
+.hd{background:#151b33f5;border-bottom:1px solid #d9b27355}
+#menuBtn span{background:var(--ink)}
+.logo .sc{color:var(--gold)}
+.fav-ic{color:var(--gold)}
+.fav-ic b{background:var(--gold);color:var(--navy)}
+.drawer{background:var(--navy)}
+.hero{height:610px;background:radial-gradient(50% 35% at 70% 40%,#e2b97a40,#0000 70%),radial-gradient(30% 20% at 20% 75%,#e2b97a30,#0000 70%),var(--navy)}
+.hero::before{background:radial-gradient(circle,#fff 0 1px,#0000 1.5px) 0 0/53px 61px,radial-gradient(circle,#ffe9b9 0 1px,#0000 1.5px) 20px 30px/89px 71px;opacity:.5}
+.hero h1{left:0;right:0;text-align:center;top:34px;font-family:var(--en);color:var(--gold);font-size:38px;letter-spacing:.18em;line-height:1.15}
+.hero h1::after{content:"";display:block;width:140px;height:14px;margin:12px auto 0;background:
+ linear-gradient(var(--gold),var(--gold)) 50% 50%/100% 1px no-repeat,linear-gradient(45deg,#0000 40%,var(--gold) 40% 60%,#0000 60%) 50% 50%/14px 14px no-repeat}
+/* アールデコの額（角を切った枠）と灯り */
+.hero .p1,.hero .p2{padding:6px;background:linear-gradient(135deg,#f3d9a4,#a07a3c);clip-path:polygon(14px 0,calc(100% - 14px) 0,100% 14px,100% calc(100% - 14px),calc(100% - 14px) 100%,14px 100%,0 calc(100% - 14px),0 14px)}
+.hero .p1 img,.hero .p2 img{clip-path:polygon(10px 0,calc(100% - 10px) 0,100% 10px,100% calc(100% - 10px),calc(100% - 10px) 100%,10px 100%,0 calc(100% - 10px),0 10px);filter:sepia(.12) brightness(.97)}
+.hero .p1{top:168px;right:24px;width:50%;height:300px;box-shadow:none}
+.hero .p2{left:24px;top:250px;bottom:auto;width:38%;height:214px;box-shadow:none}
+.hero .card{left:auto;right:24px;top:auto;bottom:66px;background:#0e1326e6;border:1px solid var(--gold);padding:10px 16px;text-align:center}
+.hero .card p{color:var(--ink);font-family:var(--en);font-size:15px}
+.hero .card .sc{color:var(--gold);font-size:20px}
+.hero .copy{left:24px;right:auto;bottom:24px;text-align:left;color:#d9d1c2;width:auto}
+.rank{background:#0e1326;border-top:1px solid #d9b27355;border-bottom:1px solid #d9b27355}
+.rank a{color:var(--gold)}
+.rank .ph{outline:1px solid var(--gold);outline-offset:3px}
+.ttl .en{color:var(--gold)}
+.ttl::after{content:"◆";display:block;color:var(--gold);font-size:8px;margin-top:8px}
+.more{border-color:var(--gold);color:var(--gold)}
+.look .ph,.it .ph{outline:1px solid #d9b27366;outline-offset:3px;background:#1c2440}
+.look .ph span{background:var(--navy);color:var(--gold)}
+.it .br{color:var(--gold)}
+.it .j{color:var(--gold)}
+.it .fav{background:#151b33d9;color:var(--gold)}
+.sample{background:#151b33cc}
+.search{color:var(--ink);border-bottom-color:var(--gold)}
+.chip{background:#1c2440;border-color:var(--line);color:var(--ink)}
+.chip.on{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.btn{background:var(--gold);color:var(--navy)}
+.btn.rose{background:linear-gradient(90deg,#c99a55,#f0d29a,#c99a55);color:var(--navy)}
+.btn.w{background:none;color:var(--gold);border-color:var(--gold)}
+.btn.off{background:#2c3558;color:#7d7f95}
+.spec th,.spec td{border-color:var(--line)}
+.rv{background:#1c2440;border:1px solid #d9b27355}
+.rv dt{color:var(--gold)}
+.ft{background:#0e1326;color:#cfc6b4}
+.ft .sc{color:var(--gold)}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Cache-Control" content="no-cache">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moresto closet｜盛れスト♡お買い物リスト</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Pinyon+Script&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?20261204j">
+<script>/* デザイン：何も付けない＝標準（大理石×最初の配置）。?v=first 最初の試作／musee ミュゼ／marble 大理石アーチ／cafe パリのカフェ／village 絵本の村／belle ベル・エポック／night 夜カフェ */
+const V=new URLSearchParams(location.search).get("v")||"main";
+if(/^(main|musee|marble|cafe|village|belle|night)$/.test(V)){document.write('<link rel="stylesheet" href="theme-'+V+'.css?20261204j">');document.documentElement.dataset.v=V}
+const F=new URLSearchParams(location.search).get("f");
+if(/^[a-d]$/.test(F||""))document.write('<link rel="stylesheet" href="fonts-mix/'+F+'.css?1">');</script>
+</head>
+<body>
+<div class="bar">PR｜当サイトはアフィリエイト広告を利用しています</div>
+<header class="hd">
+  <button class="ic-btn" id="menuBtn" aria-label="メニュー"><span></span><span></span><span></span></button>
+  <a href="#/" class="logo"><span class="sc">Moresto</span><small>盛れスト♡お買い物リスト</small></a>
+  <a href="#/fav" class="ic-btn fav-ic" aria-label="お気に入り">♡<b id="favn"></b></a>
+</header>
+<nav class="drawer" id="drawer">
+  <a href="#/">HOME</a>
+  <a href="#/posts">LOOK<small>投稿から探す</small></a>
+  <a href="#/items">ITEM<small>アイテムから探す</small></a>
+  <a href="#/fav">FAVORITE<small>お気に入り</small></a>
+  <a href="https://www.instagram.com/munyupuru.20atheart/" target="_blank" rel="noopener">INSTAGRAM<small>@munyupuru.20atheart</small></a>
+  <a href="https://www.tiktok.com/@munyupuru.20atheart" target="_blank" rel="noopener">TIKTOK<small>@munyupuru.20atheart</small></a>
+</nav>
+<main id="app"></main>
+<footer class="ft">
+  <p class="sc">Moresto closet</p>
+  <p>骨ストの正解より、着たい服。<br>判定・レビューはすべて本人が着て決めています ∪｡･c･｡∪</p>
+  <p class="sns"><a href="https://www.instagram.com/munyupuru.20atheart/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@munyupuru.20atheart" target="_blank" rel="noopener">TikTok</a></p>
+  <small>当サイトはアフィリエイト広告（PR）を含みます。価格・在庫は各ショップでご確認ください。</small>
+</footer>
+<script src="app.js?20261204j"></script>
+</body>
+</html>

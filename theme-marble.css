@@ -1,0 +1,53 @@
+/* 白い大理石：白×グレーの石目にシャンパンゴールド、アーチ形の写真 */
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Marcellus&display=swap");
+:root{--rose:#b39a6b;--rose2:#f4f1ec;--mauve:#ece8e2;--beige:#f6f4f0;--ink:#2f2c2a;--mut:#9b958e;--line:#e6e1da;
+--gold:#c2a875;--en:"Marcellus","Cinzel",serif}
+body{background:#fdfcfa url(images/marble.jpg) center/700px fixed}
+main{background:#fffffff2}
+.bar{background:#2f2c2a;color:#e5d6b5;letter-spacing:.14em}
+.hd{background:#fffffff2;border-bottom:1px solid var(--gold)}
+.logo .sc{color:var(--ink)}
+.logo small{color:var(--gold)}
+.fav-ic{color:var(--ink)}
+.fav-ic b{background:var(--gold)}
+
+/* 大理石の上にアーチの写真 */
+.hero{background:url(images/marble.jpg) center/640px;height:600px}
+.hero::before{background:linear-gradient(180deg,#fff0 60%,#ffffffa0)}
+.hero h1{font-family:"Cinzel",serif;color:var(--ink);font-size:30px;line-height:1.15;letter-spacing:.2em;left:0;right:0;text-align:center;top:30px}
+.hero h1::after{content:"";display:block;width:60px;height:1px;background:var(--gold);margin:12px auto 0}
+.hero .p1,.hero .p2{border-radius:999px 999px 0 0;overflow:hidden;outline:1px solid var(--gold);outline-offset:6px;box-shadow:0 18px 30px #2f2c2a22}
+.hero .p1{top:150px;right:28px;width:48%;height:300px}
+.hero .p2{left:28px;top:218px;bottom:auto;width:38%;height:236px}
+.hero .card{left:auto;right:16px;top:auto;bottom:74px;background:#fffffff0;border:1px solid var(--gold);padding:12px 18px;text-align:center}
+.hero .card p{font-family:"Cinzel",serif;font-size:14px;color:var(--ink)}
+.hero .card .sc{color:var(--gold);font-size:20px}
+.hero .copy{left:28px;right:auto;bottom:30px;width:auto;text-align:left;color:var(--ink);font-size:10.5px}
+
+.rank{background:#fffffff2;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.rank a{font-family:"Cinzel",serif;color:var(--ink)}
+.rank .ph{border-radius:999px 999px 0 0;aspect-ratio:3/4}
+.ttl .en{font-family:"Cinzel",serif;font-size:24px;letter-spacing:.22em}
+.ttl small{color:var(--gold)}
+.ttl::after{content:"◇";display:block;color:var(--gold);font-size:10px;margin-top:8px}
+.more{font-family:"Cinzel",serif;font-size:12px;border-color:var(--gold);color:var(--ink);border-radius:99px}
+
+.look .ph{border-radius:200px 200px 0 0}
+.look .ph span{font-family:"Cinzel",serif;background:#fffffff0}
+.it .ph{background:#f4f1ec;border-radius:120px 120px 0 0}
+.it .br{font-family:"Cinzel",serif;color:var(--gold)}
+.it .j{color:var(--gold)}
+.chip{border-radius:99px;border-color:var(--line)}
+.chip.on{background:var(--ink);border-color:var(--ink)}
+.search{border-bottom-color:var(--gold)}
+.btn{border-radius:99px;background:var(--ink)}
+.btn.rose{background:linear-gradient(90deg,#b39a6b,#d6c193,#b39a6b)}
+.btn.w{border-color:var(--gold)}
+.phead .ph{border-radius:300px 300px 0 0}
+.rv{background:url(images/marble.jpg) center/500px;border:1px solid var(--line)}
+.rv dt{color:var(--gold)}
+.drawer{background:#fdfcfa url(images/marble.jpg) center/600px}
+.drawer a{font-family:"Cinzel",serif;font-size:18px}
+.ft{background:#2f2c2a;color:#d9cfbf}
+.ft .sc{color:#e5d6b5}
+.ft a{font-family:"Cinzel",serif}
