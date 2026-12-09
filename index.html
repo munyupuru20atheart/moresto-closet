@@ -35,8 +35,18 @@ if(/^[a-d]$/.test(F||""))document.write('<link rel="stylesheet" href="fonts-mix/
   <p class="sc">Moresto closet</p>
   <p>骨ストの正解より、着たい服。<br>判定・レビューはすべて本人が着て決めています ∪｡･c･｡∪</p>
   <p class="sns"><a href="https://www.instagram.com/munyupuru.20atheart/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@munyupuru.20atheart" target="_blank" rel="noopener">TikTok</a></p>
-  <small>当サイトはアフィリエイト広告（PR）を含みます。価格・在庫は各ショップでご確認ください。</small>
+  <small>当サイトはアフィリエイト広告（PR）を含みます。価格・在庫は各ショップでご確認ください。<br>当サイトは、アクセス数を知るためにGoogleアナリティクス（Cookieを使用）を利用しています。個人を特定する情報は集めていません。詳しくは<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Googleのポリシー</a>をご覧ください。</small>
 </footer>
+<script>/* アクセス解析（Googleアナリティクス）。GA_ID に測定ID（G-…）を入れると動く。手元のプレビュー（localhost）では数えない */
+const GA_ID = "G-FWHLD5EGJT";
+if (GA_ID && !/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+  const s = document.createElement("script"); s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID; document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || []; window.gtag = function () { dataLayer.push(arguments); };
+  gtag("js", new Date()); gtag("config", GA_ID, { send_page_view: false });
+  /* #/item/HL-010 → /moresto-closet/item/HL-010 のように、ページごとに分けて数える */
+  const pv = () => gtag("event", "page_view", { page_location: location.origin + location.pathname + location.hash.replace(/^#\/?/, ""), page_title: document.title });
+  pv(); addEventListener("hashchange", pv);
+}</script>
 <script src="app.js?20261204j"></script>
 </body>
 </html>
