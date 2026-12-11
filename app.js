@@ -188,7 +188,7 @@ document.addEventListener("click", (e) => {
 
 // スプシの「公開」が「はい」の服・投稿だけ出す
 fetch("data/site.json").then((r) => r.json()).then((d) => {
-  d.items = d.items.filter((i) => i.public === "はい");
+  d.items = d.items.filter((i) => i.public === "はい").sort((a, b) => b.id.localeCompare(a.id)); /* 新しく足した服（IDが大きい）を前に */
   d.posts = d.posts.filter((p) => p.public === "はい");
   DATA = d; render();
 });
