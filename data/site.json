@@ -235,9 +235,90 @@
         "images/HL-011.jpg"
       ],
       "public": "はい"
+    },
+    {
+      "brand": "SHEIN",
+      "judge": "盛れスト",
+      "good": "高見えする！／フリル強めだけど、事故らない(｡•ᗜ•｡)／ドットもちょうどいい大きさでかわち🖤／ワンショルの斜め具合が絶妙にかわいい／服と首輪ｗがつながってるから形キープできる／手首が締まっていてたゆん感がいい",
+      "bad": "首輪が長すぎる！（後ろでピンで留めて着てる）／生地が硬めで着脱しにくい",
+      "tip": "結構甘めだから、下は上品な黒系でコーデを組むといい感じかも／髪形をハーフアップとかにすると姫になって神",
+      "link": "https://onelink.shein.com/63/6axyal4ad46a?ismg_ol=B8OvSADdc95_01_KOC-C",
+      "linkType": "アフィリエイト",
+      "posts": [
+        "vs-04"
+      ],
+      "id": "HL-012",
+      "name": "ドットフリルワンショルトップス",
+      "category": "トップス",
+      "size": "S",
+      "status": "販売中",
+      "photo": "images/HL-012.jpg",
+      "photos": [
+        "images/HL-012.jpg"
+      ],
+      "public": "はい"
+    },
+    {
+      "brand": "SHEIN",
+      "judge": "盛れスト",
+      "good": "困ったときはこれ着てるw／1家に1着あっていい^> ·̫ <^🎶／ブラウンも持ってるけど、良過ぎてほまに何個あってもいい！w",
+      "bad": "",
+      "tip": "",
+      "link": "https://onelink.shein.com/63/6axybqjxyp38?ismg_ol=5c3TuNTvdSW_01_KOC-C",
+      "linkType": "アフィリエイト",
+      "posts": [
+        "vs-04"
+      ],
+      "id": "HL-013",
+      "name": "黒のショートパンツ",
+      "category": "ボトムス",
+      "size": "M",
+      "status": "販売中",
+      "photo": "images/HL-013.jpg",
+      "photos": [
+        "images/HL-013.jpg",
+        "images/HL-013_2.jpg"
+      ],
+      "public": "はい"
+    },
+    {
+      "brand": "SHEIN",
+      "judge": "盛れスト",
+      "good": "この丈感絶妙で、足首隠れるのに太見えしない◎／厚底＆ヒールでスタイルアップ／ストッキングの時靴困る問題あるけど、いつもこれ履いてる૮₍♡>𖥦< ₎ა",
+      "bad": "靴自体が少し硬め／きつめに感じたから大きめ買ってもいいかも／通気性がないからだいぶ蒸れる🥹",
+      "tip": "黒いショートボトム、黒いストッキングと合わせてブラックコーデ",
+      "link": "https://onelink.shein.com/63/6axyco3gvmou?ismg_ol=4bmUWBlxYfX_01_KOC-C",
+      "linkType": "アフィリエイト",
+      "posts": [
+        "vs-04"
+      ],
+      "id": "HL-014",
+      "name": "厚底ショートブーツ",
+      "category": "シューズ",
+      "size": "",
+      "status": "販売中",
+      "photo": "images/HL-014.jpg",
+      "photos": [
+        "images/HL-014.jpg"
+      ],
+      "public": "はい"
     }
   ],
   "posts": [
+    {
+      "id": "vs-04",
+      "title": "無難な服の日VS好きな服の日｜どっちが自分らしい？",
+      "date": "2026-12-05",
+      "desc": "",
+      "reel": "https://www.instagram.com/reel/DgkZqOny8W9/",
+      "photo": "images/post-vs-04.jpg",
+      "items": [
+        "HL-012",
+        "HL-013",
+        "HL-014"
+      ],
+      "public": "はい"
+    },
     {
       "id": "vlog-06",
       "title": "Vlog｜好きな服を着て出かける28歳の1日",

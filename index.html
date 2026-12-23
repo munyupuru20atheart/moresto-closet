@@ -8,10 +8,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Pinyon+Script&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?20261211a">
+<link rel="stylesheet" href="style.css?20261223a">
 <script>/* デザイン：何も付けない＝標準（大理石×最初の配置）。?v=first 最初の試作／musee ミュゼ／marble 大理石アーチ／cafe パリのカフェ／village 絵本の村／belle ベル・エポック／night 夜カフェ */
 const V=new URLSearchParams(location.search).get("v")||"main";
-if(/^(main|musee|marble|cafe|village|belle|night)$/.test(V)){document.write('<link rel="stylesheet" href="theme-'+V+'.css?20261211a">');document.documentElement.dataset.v=V}
+if(/^(main|musee|marble|cafe|village|belle|night)$/.test(V)){document.write('<link rel="stylesheet" href="theme-'+V+'.css?20261223a">');document.documentElement.dataset.v=V}
 const F=new URLSearchParams(location.search).get("f");
 if(/^[a-d]$/.test(F||""))document.write('<link rel="stylesheet" href="fonts-mix/'+F+'.css?1">');</script>
 </head>
@@ -47,6 +47,6 @@ if (GA_ID && !/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
   const pv = () => gtag("event", "page_view", { page_location: location.origin + location.pathname + location.hash.replace(/^#\/?/, ""), page_title: document.title });
   pv(); addEventListener("hashchange", pv);
 }</script>
-<script src="app.js?20261211a"></script>
+<script src="app.js?20261223a"></script>
 </body>
 </html>
