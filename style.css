@@ -106,6 +106,7 @@ main{max-width:640px;margin:0 auto}
 .rv dt{color:var(--rose);margin-top:10px}
 .rv dd{margin:0}
 .rv .ck{display:inline-block}
+.rv .kao{font-family:"Noto Sans",var(--jp);letter-spacing:0;white-space:pre}
 .pr-note{font-size:9px;color:var(--mut);text-align:center;margin-top:6px}
 .empty{text-align:center;color:var(--mut);font-size:12px;padding:50px 0}
 

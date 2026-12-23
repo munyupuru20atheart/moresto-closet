@@ -13,6 +13,17 @@ const SAMPLE = (it) => /images\/look\d/.test(it.photo || ""); // 仮の写真の
 const VER = (document.currentScript?.src.split("?")[1]) || "";
 const vsrc = (src) => VER ? `${src}?${VER}` : src; // 写真を差し替えたとき、古い写真が残らないように
 // レビュー：「／」で改行。1行が長いときは句読点などの区切りで折り返す（スマホで文の途中で切れないように）
+// 顔文字：明朝体だと「·̫」などの口が消えたり、すき間が空いたりするので、顔文字だけ別のフォントで出す（.kao）
+const KAO = /[^\u3040-\u30ff\p{sc=Han}A-Za-z0-9０-９Ａ-Ｚａ-ｚ、。！？!?（）「」『』〜～…◎＆&／/→％%❤\u200d\ufe0e\ufe0f\p{Emoji_Presentation}\p{Emoji_Modifier}\p{Emoji_Modifier_Base}]{4,}/gu;
+const kao = (t) => {
+  let out = "", at = 0;
+  for (const m of t.matchAll(KAO)) {
+    const k = m[0].trim(), i = m.index + m[0].indexOf(k);
+    if ([...k].length < 4) continue;
+    out += esc(t.slice(at, i)) + `<span class="kao">${esc(k)}</span>`; at = i + k.length;
+  }
+  return out + esc(t.slice(at));
+};
 const rvChunks = (line) => {
   const out = [];
   for (const c of line.split(/(?<=[、。！？!?＆])(?![）」』)ｗw笑！？!?〜…])|(?=（)/)) {
@@ -22,7 +33,7 @@ const rvChunks = (line) => {
   }
   // 区切りが無くて長いときは「から」「けど」「ので」のあとでも折り返せるようにする
   const soft = out.flatMap((c) => c.length > 16 ? c.split(/(?<=から|けど|ので|くて|\p{sc=Han}で)(?=.{6,})/u) : [c]);
-  return soft.map((c) => `<span class="ck">${esc(c)}</span>`).join("");
+  return soft.map((c) => `<span class="ck">${kao(c)}</span>`).join("");
 };
 const rvLines = (b) => b.split(/\s*[／/]\s*/).filter(Boolean).map(rvChunks).join("<br>");
 const img = (src, alt) => src ? `<img src="${esc(vsrc(src))}" alt="${esc(alt)}" loading="lazy">` : "";
@@ -190,5 +201,8 @@ document.addEventListener("click", (e) => {
 fetch("data/site.json").then((r) => r.json()).then((d) => {
   d.items = d.items.filter((i) => i.public === "はい").sort((a, b) => b.id.localeCompare(a.id)); /* 新しく足した服（IDが大きい）を前に */
   d.posts = d.posts.filter((p) => p.public === "はい");
+  // レビューに出てくる顔文字の記号だけ、Noto Sans から読み込む（端末によって口が消えないように）
+  const k = [...new Set(d.items.flatMap((i) => [i.good, i.bad, i.tip].join("／").match(KAO) || []).join(""))].join("");
+  if (k) document.head.insertAdjacentHTML("beforeend", `<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans&text=${encodeURIComponent(k)}&display=swap">`);
   DATA = d; render();
 });
