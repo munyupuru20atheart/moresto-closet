@@ -4,7 +4,7 @@ let DATA = { items: [], posts: [] };
 const S = { q: "", cat: "ALL", brand: "ALL", judge: "ALL", sale: false };
 const fav = new Set(JSON.parse(localStorage.getItem("fav") || "[]"));
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-const JUDGES = ["盛れスト", "惜しスト", "事故スト", "未判定"];
+const JUDGES = ["盛れスト", "普通スト", "惜しスト", "事故スト", "未判定"];
 const jOf = (it) => it.judge || "未判定";
 const item = (id) => DATA.items.find((i) => i.id === id);
 const sold = (it) => it.status === "売り切れ";
@@ -38,6 +38,17 @@ const rvChunks = (line) => {
 const rvLines = (b) => b.split(/\s*[／/]\s*/).filter(Boolean).map(rvChunks).join("<br>");
 const img = (src, alt) => src ? `<img src="${esc(vsrc(src))}" alt="${esc(alt)}" loading="lazy">` : "";
 
+// 投稿の写真が2枚以上あるとき（photos）は、全部を重ねておいて、3秒ごとに1枚ずつ出す
+let slide = 0;
+const slides = (p) => (p.photos || []).length > 1
+  ? `<div class="ph fade">${p.photos.map((s, n) => img(s, p.title).replace("<img", `<img${n === slide % p.photos.length ? ' class="on"' : ""}`)).join("")}`
+  : `<div class="ph">${img(p.photo, p.title)}`;
+setInterval(() => {
+  if (document.hidden) return;
+  slide++;
+  document.querySelectorAll(".fade").forEach((f) => { const l = f.querySelectorAll("img"); l.forEach((x, n) => x.classList.toggle("on", n === slide % l.length)); });
+}, 3000);
+
 function card(it) {
   return `<div class="it">
     <div class="phw"><a href="#/item/${it.id}" class="ph">${img(it.photo, it.name)}
@@ -49,7 +60,7 @@ function card(it) {
   </div>`;
 }
 
-const lookCard = (p) => `<a class="look" href="#/post/${p.id}"><div class="ph">${img(p.photo, p.title)}<span>${p.items.length} ITEMS</span></div>
+const lookCard = (p) => `<a class="look" href="#/post/${p.id}">${slides(p)}<span>${p.items.length} ITEMS</span></div>
   <h3>${esc(p.title)}</h3><p>${p.date.replaceAll("-", ".")}</p></a>`;
 
 function filtered(list) {
@@ -112,7 +123,7 @@ const views = {
     if (!p) return `<p class="empty">投稿が見つからなかったょ</p>`;
     const list = p.items.map(item).filter(Boolean);
     return `<p class="crumb"><a href="#/">HOME</a> / <a href="#/posts">LOOK</a></p>
-      <section class="phead"><div class="ph">${img(p.photo, p.title)}</div>
+      <section class="phead">${slides(p)}</div>
         <span class="d">${p.date.replaceAll("-", ".")}</span><h1>${esc(p.title)}</h1><p>${esc(p.desc)}</p>
         <a class="btn" href="${esc(p.reel)}" target="_blank" rel="noopener">リールを見る</a>
         <a class="btn w" href="#/posts">投稿一覧へ</a></section>
@@ -169,7 +180,7 @@ document.addEventListener("input", (e) => {
   S.q = e.target.value; const pos = e.target.selectionStart; render();
   const q = document.getElementById("q"); q.focus(); q.setSelectionRange(pos, pos);
 });
-window.addEventListener("hashchange", () => { Object.assign(S, { q: "", cat: "ALL", brand: "ALL", judge: "ALL", sale: false }); render(); scrollTo(0, 0); });
+window.addEventListener("hashchange", () => { Object.assign(S, { q: "", cat: "ALL", brand: "ALL", judge: "ALL", sale: false }); slide = 0; render(); scrollTo(0, 0); });
 
 // スプシの「商品」タブ（服1着＝1列、A列が項目名）を、サイトで使う形に直す
 const KEYS = { "商品ID": "id", "写真ファイル名": "photo", "公開": "public", "ブランド": "brand", "商品名": "name", "カテゴリ": "category",

@@ -147,3 +147,8 @@ main{max-width:640px;margin:0 auto}
 .wp .x small{display:block;font-family:var(--en);font-size:10px;color:var(--mut);letter-spacing:.1em}
 .wp .ar{font-size:20px;color:var(--mut)}
 .ft .sns{display:flex;justify-content:center;gap:28px;margin:6px 0}
+/* 投稿の写真を時間ごとに切り替える（2026-12-24） */
+.fade{display:grid;grid-template:100%/100%}
+.fade img{grid-area:1/1;opacity:0;transition:opacity .8s}
+.fade img.on{opacity:1}
+@media (prefers-reduced-motion:reduce){.fade img{transition:none}}
